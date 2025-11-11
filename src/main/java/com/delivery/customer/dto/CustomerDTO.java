@@ -1,0 +1,23 @@
+package com.delivery.customer.dto;
+
+import java.time.LocalDateTime;
+
+public class CustomerDTO {
+    private Long customerId;
+    private String name;
+    private String email;
+    private String phone;
+    private LocalDateTime createdAt;
+
+    // Getters and Setters
+    public Long getCustomerId() { return customerId; }
+    public void setCustomerId(Long customerId) { this.customerId = customerId; }
+    public String getName() { return name; }
+    public void setName(String name) { this.name = name; }
+    public String getEmail() { return email; }
+    public void setEmail(String email) { this.email = email; }
+    public String getPhone() { return phone; }
+    public void setPhone(String phone) { this.phone = phone; }
+    public LocalDateTime getCreatedAt() { return createdAt; }
+    public void setCreatedAt(LocalDateTime createdAt) { this.createdAt = createdAt; }
+}
